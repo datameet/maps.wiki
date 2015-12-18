@@ -11,4 +11,7 @@ AC GP maps
 http://ceobihar.nic.in/map/MainMenu.asp
 
 **Slum Areas**
+
 http://www.mhupa.gov.in/User_Panel/SlumFreeCityView.aspx?TypeID=1311
+
+**Census town ward maps**
