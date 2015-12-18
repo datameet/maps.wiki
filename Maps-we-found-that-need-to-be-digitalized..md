@@ -7,11 +7,10 @@ District
 West Champaran
 http://westchamparan.bih.nic.in/mapphot.htm
 
-AC GP maps
-http://ceobihar.nic.in/map/MainMenu.asp
+- [AC GP maps](http://ceobihar.nic.in/map/MainMenu.asp)
 
 **Slum Areas**
+- [Rajiv Awas Yojana - Housing for the poor programme, Slum free city plan of action](http://www.mhupa.gov.in/User_Panel/SlumFreeCityView.aspx?TypeID=1311) By bhuvana archi
 
-http://www.mhupa.gov.in/User_Panel/SlumFreeCityView.aspx?TypeID=1311
 
 **Census town ward maps**
