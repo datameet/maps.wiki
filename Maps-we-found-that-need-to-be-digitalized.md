@@ -1,1 +1,0 @@
-- [Rajiv Awas Yojana - Housing for the poor programme, Slum free city plan of action](http://www.mhupa.gov.in/User_Panel/SlumFreeCityView.aspx?TypeID=1311) By bhuvana archi
