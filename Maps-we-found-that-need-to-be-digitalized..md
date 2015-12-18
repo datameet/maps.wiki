@@ -1,4 +1,4 @@
-Bihar Block/GP/AC/Village Maps
+**Bihar Block/GP/AC/Village Maps**
 
 Atlas
 http://gis.bih.nic.in/Map/BiharMap.aspx
@@ -9,3 +9,6 @@ http://westchamparan.bih.nic.in/mapphot.htm
 
 AC GP maps
 http://ceobihar.nic.in/map/MainMenu.asp
+
+**Slum Areas**
+http://www.mhupa.gov.in/User_Panel/SlumFreeCityView.aspx?TypeID=1311
