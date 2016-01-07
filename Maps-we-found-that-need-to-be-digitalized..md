@@ -3,7 +3,7 @@
 - [District West Champaran](http://westchamparan.bih.nic.in/mapphot.htm)
 - [AC GP maps](http://ceobihar.nic.in/map/MainMenu.asp)
 
-**Gujarat Block/GP/AC/Village Maps **
+**Gujarat Block/GP/AC/Village Maps**
 - [All Village/Taluk/District maps](https://revenuedepartment.gujarat.gov.in/village-map) published by Revenue Dept of Govt of Gujarat
 
 **Slum Areas**
