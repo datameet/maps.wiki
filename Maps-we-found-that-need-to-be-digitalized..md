@@ -6,7 +6,7 @@
 **Gujarat Block/GP/AC/Village Maps**
 - [All Village/Taluk/District maps](https://revenuedepartment.gujarat.gov.in/village-map) published by Revenue Dept of Govt of Gujarat
 
-**Kerala Block/GP/Mun/Coporations. 
+**Kerala Block/GP/Mun/Coporations**
 -(http://delimitation.lsgkerala.gov.in/map) as on 2010
 
 **Slum Areas**
